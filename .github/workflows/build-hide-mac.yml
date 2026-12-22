@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   mac:
-    runs-on: macos-14  # macos-15 sat in the queue unassigned (Dec 2026)
+    runs-on: macos-15
     timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
